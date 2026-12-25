@@ -1,0 +1,42 @@
+# Cafe website (sample name: Nurai)
+
+A website for one cafe: coffee pulled a metre through the air as you scroll, five drinks that fill their own glass, snacks you can bite, and ordering ahead.
+Pages: home, menu, story, visit, order, and a page for wrong links.
+
+## Run it
+
+Upload the whole folder to any web host (Netlify, Vercel, Hostinger, cPanel). No build step, no database.
+On your own computer use `run-all-sites.bat`. Double-clicking `index.html` also opens the site, but browsers block the live 3D parts for files opened from disk, so you see the still version.
+
+## Turn it into the client's site
+
+| What | Where |
+|---|---|
+| Name, phone, WhatsApp, email, address, hours, colours | `brand.js` |
+| Drinks, snacks, prices, moods, the blend | `content.js` |
+| Longer texts on a page | the `.html` file of that page |
+| Photos | `media/img`: a big file `name.webp` and, for some, a small one `name-s.webp` |
+
+**Show it under a client's name first.** Add the name and a colour set to the link:
+`index.html?name=Madras%20Kaapi&palette=jaggery`
+Colour sets: rosemilk, tender, jaggery. This works while `demoPanel` in `brand.js` is `true`. Set it to `false` before launch.
+
+`local` in `brand.js` is the name in Tamil (or any script). Leave it empty if there is none, and the ordinary name takes its place.
+
+## Before it goes live
+
+- Prices, hours, address and phone numbers are samples.
+- The cold drinks and the steel tumbler are 3D pictures made for this site. A new drink needs a new picture in `media/img` and a line in `media/drinks.json` (where its rim and level are).
+- The room behind the fogged window is a stock photo. Use the client's own room.
+
+## How ordering works
+
+The customer adds things, mixes a coffee, picks a time and sends the order on WhatsApp or email, or copies it. They pay at the counter. The site takes no money and never says an order is accepted.
+
+## Good to know
+
+- Made for a phone first. The wide layout starts at 821 px.
+- Visitors who ask their phone for less motion get a still version of every scene. So does a device without 3D graphics.
+- Sound is off until someone taps the sound button. The same tap asks iPhones for permission to use tilt.
+- Not yet tried on a real phone. Open it on two or three (one of them cheap) before you show it to a client.
+- Where the pictures come from is in `CREDITS.md`.
